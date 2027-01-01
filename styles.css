@@ -1,0 +1,93 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    color: #000;
+    background-color: #fff;
+}
+
+h1 {
+    text-align: center;
+    font-size: 32px;
+    margin: 20px 0 10px;
+}
+
+.menu {
+    padding: 10px;
+}
+
+.menu::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+.menu-item {
+    position: relative;
+    float: left;
+    width: calc(100% - 20px);
+    margin: 10px;
+    padding: 15px;
+    border: 1px solid black;
+    background-color: #fff7f7;
+}
+
+.menu-item p {
+    margin: 35px 0 0;
+    line-height: 1.4;
+    text-align: justify;
+}
+
+.menu-title {
+    position: absolute;
+    top: -1px;
+    right: -1px;
+    width: 140px;
+    margin: 0;
+    padding: 6px;
+    border: 1px solid black;
+    font-size: 20px;
+    text-align: center;
+}
+
+.introduction {
+    background-color: #f4c2c2;
+}
+
+.education {
+    background-color: #c0392b;
+    color: white;
+}
+
+.hobbies {
+    background-color: #fff2a8;
+}
+
+
+@media (min-width: 992px) {
+    .menu-item {
+        width: calc(33.333% - 20px);
+    }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+    .menu-item {
+        width: calc(50% - 20px);
+    }
+
+    .menu-item:nth-of-type(3) {
+        clear: left;
+        width: calc(100% - 20px);
+    }
+}
+
+@media (max-width: 767px) {
+    .menu-item {
+        width: calc(100% - 20px);
+    }
+}
