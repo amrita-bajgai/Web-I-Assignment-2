@@ -4,6 +4,6 @@ Topic: My Introduction
 
 Assignment of WEB I
 
-(Summitted to: Dipendra Silwal Sir)
+Summitted to: Dipendra Silwal Sir
 
 Submitted by: Amrita Bajgai
